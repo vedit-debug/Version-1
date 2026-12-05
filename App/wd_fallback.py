@@ -7,9 +7,7 @@ withdrawals_settled:
   - dated by updated_at (the same time as the TAT's Wid_End_Time);
   - its amount is gross, so it is turned into the TAT's paid amount with the brand's own share
     paid / (paid + commission) over the last FB_WD_NET_DAYS days of TAT files.
-Chosen over the Metabase report after the 1-3 Dec 2026 check: ClickHouse within about 1.6% of the TAT on every day
-for all three brands, Metabase 15-25% low. The table has no status column, so a withdrawal reversed later stays in;
-in November it also had days far off (Tez888) and whole days missing (Khel222). These figures stand in only until
+
 the TAT files arrive, and the TAT replaces them as soon as they do.
 The rows are kept per player and day in the table wd_fb; vip.py reads the TAT up to the day of its last file and
 wd_fb after it. Every refresh reads again the last FB_WD_REREAD_DAYS days.
