@@ -1,6 +1,6 @@
 r"""Daily refresh of Agent performance and Segment analysis.
 
-    1. withdrawals: fetch yesterday's withdrawal TAT files from Telegram (Tez888, Playwise365, Khel222)
+    1. withdrawals: fetch yesterday's withdrawal TAT files from Telegram 
        and merge them into the cache. Deposit files are not downloaded or read: deposits come from ClickHouse.
     2. vip.py: agent list, segments, deposits, GGR and NGR from ClickHouse (JeetKhel from its warehouse).
     3. mis_run.py (config.MIS_IN_REFRESH, once the MIS is set up): the MIS and Financial Summary numbers, with the MIS
